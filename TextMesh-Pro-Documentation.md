@@ -223,3 +223,7 @@ Width adjustments override each other, and the closing tag reverts to the origin
 
     I remember when we had lots of space for text.
     <width=60%>But those days are long gone.
+
+***
+#### References:
+http://digitalnativestudios.com/textmeshpro/docs/rich-text/
