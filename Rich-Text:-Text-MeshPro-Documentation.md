@@ -60,7 +60,7 @@ The closing tag reverts back to the font's normal spacing.
 
 ### Font
 
-You can switch to a different font via <font="fontAssetName">. From then on until you close the tag, the default font will be replaced by the font that you specified. You can also specify a material to use, so you can switch between different materials for a single font. Font and material assets must be placed inside a specifc folder, defined in the settings asset.
+You can switch to a different font via `<font="fontAssetName">`. From then on until you close the tag, the default font will be replaced by the font that you specified. You can also specify a material to use, so you can switch between different materials for a single font. Font and material assets must be placed inside a specifc folder, defined in the settings asset.
 
 Font tags can be nested. Reverting to the default font can be done by closing all font tags, or by using default as the font asset name.
 
@@ -95,7 +95,7 @@ The closing tag ends the indentation of lines.
 
 ### Text Link
 
-You can use <link="ID">my link</link> to add link metadata to a text segment. The link ID should be unique to allow you to retrieve its ID and link text content when the user interacts with your text.
+You can use `<link="ID">my link</link>` to add link metadata to a text segment. The link ID should be unique to allow you to retrieve its ID and link text content when the user interacts with your text.
 
 You do not have to give each link a unique ID. You can reuse IDs when it makes sense, for example when linking to the same data multiple times. The linkInfo array will contain each ID only once.
 
@@ -130,7 +130,7 @@ Marks tags don't stack, they replace each other.
 
 You can override a font's character spacing and turn it into a monospace font with the mspace tag. This will force all characters to claim the same horizontal space. You can use pixels or font units to set the monospace character width.
 
-The </mspace> tag clears all monospace overrides.
+The `</mspace>` tag clears all monospace overrides.
 
     Any font can become<mspace=2.75em> monospace, if you really want it.
 
@@ -178,9 +178,9 @@ This tag interacts with word wrapping by sticking to the words it touches. If yo
 
 ### Sprite
 
-You can use the sprite tag to insert images from a sprite atlas into your text. You can access sprites by index <sprite index=1> or by name <sprite name="spriteName">. This inserts a sprite from the default asset.
+You can use the sprite tag to insert images from a sprite atlas into your text. You can access sprites by index `<sprite index=1>` or by name `<sprite name="spriteName">`. This inserts a sprite from the default asset.
 
-To use a different sprite asset, use <sprite="assetName" index=1> or <sprite="assetName" name="spriteName">. Sprite assets must be located in a specific folder, defined by the settings asset.
+To use a different sprite asset, use `<sprite="assetName" index=1>` or `<sprite="assetName" name="spriteName">`. Sprite assets must be located in a specific folder, defined by the settings asset.
 
 If you're using a sprite index from the default sprite asset, you can use the index shorthand <sprite=1>.
 
