@@ -17,10 +17,10 @@ The following fonts are available through the `<font="[font-name]">` tag:
 
 - [Arcade SDF](https://www.dafont.com/arcade-ya.font)
 - [Arial SDF](https://docs.microsoft.com/en-us/typography/font-list/arial) `Arial SDF`
-- [Avalon Bold SDF](https://www.fontspring.com/fonts/fontsite/avalon)<b>*</b>
+- [Avalon Bold SDF](https://www.fontspring.com/fonts/fontsite/avalon)<b>*</b> `Avalon Bold SDF`
 - [Bangers SDF](https://fonts.google.com/specimen/Bangers)
 - [BerkshireSwash-Regular SDF](https://fonts.google.com/specimen/Berkshire+Swash)
-- [EBGaramond-Regular SDF](https://fonts.google.com/specimen/EB+Garamond)
+- [EBGaramond-Regular SDF](https://fonts.google.com/specimen/EB+Garamond) `EBGaramond-Regular SDF`
 - [Espinosa Nova](https://www.myfonts.com/fonts/estudio-ch/espinosa-nova/) `EspinosaNova-Regular SDF`
    - EspinosaNova-Bold SDF
    - EspinosaNova-BoldItalic SDF
@@ -32,7 +32,7 @@ The following fonts are available through the `<font="[font-name]">` tag:
    - EspinosaNova-Titling SDF
 - [Impact SDF](https://www.fonts.com/font/microsoft-corporation/impact/regular)
 
-<sup>*Unsure if this is the correct font.</sup>
+<sup>*Unsure if this is the correct font. Also, doesn't work in the Cyclopedia.</sup>
 
 Remember to close the tag with the `</font>` tag.
 
