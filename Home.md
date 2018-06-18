@@ -15,24 +15,18 @@
 
 The following fonts are available through the `<font="[font-name]">` tag:
 
-- [Arcade SDF](https://www.dafont.com/arcade-ya.font)
-- [Arial SDF](https://docs.microsoft.com/en-us/typography/font-list/arial) `Arial SDF`
-- [Avalon Bold SDF](https://www.fontspring.com/fonts/fontsite/avalon)<b>*</b> `Avalon Bold SDF`
-- [Bangers SDF](https://fonts.google.com/specimen/Bangers)
-- [BerkshireSwash-Regular SDF](https://fonts.google.com/specimen/Berkshire+Swash) `BerkshireSwash-Regular SDF`
-- [EBGaramond-Regular SDF](https://fonts.google.com/specimen/EB+Garamond) `EBGaramond-Regular SDF`
+- [Arcade](https://www.dafont.com/arcade-ya.font)
+- [Arial](https://docs.microsoft.com/en-us/typography/font-list/arial) <sup>**&#9840;**</sup> `Arial SDF`
+- [Avalon](https://www.fontspring.com/fonts/fontsite/avalon)<b>*</b> <sup>**&#9840;**</sup> `Avalon Bold SDF`
+- [Bangers](https://fonts.google.com/specimen/Bangers) <sup>**&#9840;**</sup> `Bangers SDF`
+- [Berkshire Swash](https://fonts.google.com/specimen/Berkshire+Swash) `BerkshireSwash-Regular SDF`
+- [EB Garamond](https://fonts.google.com/specimen/EB+Garamond) `EBGaramond-Regular SDF`
 - [Espinosa Nova](https://www.myfonts.com/fonts/estudio-ch/espinosa-nova/) `EspinosaNova-Regular SDF`
-   - EspinosaNova-Bold SDF
-   - EspinosaNova-BoldItalic SDF
-   - EspinosaNova-CapitularIV SDF
-   - EspinosaNova-Italic SDF
-   - EspinosaNova-Ornaments SDF
-   - EspinosaNova-Regular SDF
-   - EspinosaNova-RotundaBoldAlt SDF
-   - EspinosaNova-Titling SDF
-- [Impact SDF](https://www.fonts.com/font/microsoft-corporation/impact/regular)
+- [Impact SDF](https://www.fonts.com/font/microsoft-corporation/impact/regular) <sup>**&#9840;**</sup> `Impact SDF`
 
-<sup>*Unsure if this is the correct font. Also, doesn't work in the Cyclopedia.</sup>
+<sup>*Unsure if this is the correct font.</sup>
+
+<sup>**&#9840;**</sup> Doesn't work in the Cyclopedia.
 
 Remember to close the tag with the `</font>` tag.
 
