@@ -3,6 +3,30 @@
 ***
 
 # Rich Text
+- Text Alignment
+- Color
+- Bold and Italic
+- Character Spacing
+- Font
+- Indentation
+- Line Height
+- Line Indentation
+- Text Link
+- Lowercase, Uppercase, and Smallcaps
+- Margin
+- Mark
+- Monospacing
+- Noparse
+- Non-breaking Spaces
+- Page Break
+- Font Size
+- Horizontal Space
+- Sprite
+- Strikethrough and Underline
+- Style
+- Subscript and Superscript
+- Vertical Offset
+- Text Width
 
 You can use rich text tags to alter the appearance and layout of your text. These tags work like HTML or XML tags, but have less strict syntax.
 
