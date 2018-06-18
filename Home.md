@@ -1,8 +1,16 @@
-# Pillars of Eternity 2: Enhanced UI - Modding Tutorial
+# Pillars of Eternity 2: Modding Wiki
 
-## Available resources:
+### Table of contents:
 
-### Fonts:
+1. **[Modding Resources](#moddin-resources)**\
+&nbsp;&nbsp;&nbsp;&nbsp;&rsaquo; [Available fonts](#available-fonts)
+2. **[Documentation](#documentation)**\
+&nbsp;&nbsp;&nbsp;&nbsp;&rsaquo; [Rich Text - Text MeshPro](https://github.com/Xaratas/pillarsofeternity-2-Enhanced-UI/wiki/TextMesh-Pro-Documentation)
+
+***
+
+## Modding Resources:
+### Available fonts:
 
 The following fonts are available through the `<font="[font-name]">` tag:
 
@@ -27,12 +35,10 @@ The following fonts are available through the `<font="[font-name]">` tag:
 
 Remember to close the tag with the `</font>` tag.
 
-#### Example:
+##### Example:
 
 ```XML
 <font="Arial SDF">Lorem ipsum...</font>
 ```
 
 ***
-
-- [Rich Text: Text MeshPro Documentation](https://github.com/Xaratas/pillarsofeternity-2-Enhanced-UI/wiki/TextMesh-Pro-Documentation)
