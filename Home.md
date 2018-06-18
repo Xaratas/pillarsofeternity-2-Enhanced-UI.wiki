@@ -19,7 +19,7 @@ The following fonts are available through the `<font="[font-name]">` tag:
 - [Arial SDF](https://docs.microsoft.com/en-us/typography/font-list/arial) `Arial SDF`
 - [Avalon Bold SDF](https://www.fontspring.com/fonts/fontsite/avalon)<b>*</b> `Avalon Bold SDF`
 - [Bangers SDF](https://fonts.google.com/specimen/Bangers)
-- [BerkshireSwash-Regular SDF](https://fonts.google.com/specimen/Berkshire+Swash)
+- [BerkshireSwash-Regular SDF](https://fonts.google.com/specimen/Berkshire+Swash) `BerkshireSwash-Regular SDF`
 - [EBGaramond-Regular SDF](https://fonts.google.com/specimen/EB+Garamond) `EBGaramond-Regular SDF`
 - [Espinosa Nova](https://www.myfonts.com/fonts/estudio-ch/espinosa-nova/) `EspinosaNova-Regular SDF`
    - EspinosaNova-Bold SDF
