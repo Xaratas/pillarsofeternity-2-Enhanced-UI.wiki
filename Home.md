@@ -29,8 +29,10 @@ Remember to close the tag with the `</font>` tag.
 
 #### Example:
 
-```
+```XML
 <font="Arial SDF">Lorem ipsum...</font>
 ```
+
+***
 
 - [Rich Text: Text MeshPro Documentation](https://github.com/Xaratas/pillarsofeternity-2-Enhanced-UI/wiki/TextMesh-Pro-Documentation)
