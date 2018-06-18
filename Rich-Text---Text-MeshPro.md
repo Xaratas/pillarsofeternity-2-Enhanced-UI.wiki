@@ -1,7 +1,8 @@
-#### Digital Native Studios
-# TextMesh Pro Documentation
+**TextMesh Pro Documentation**
 
-## Rich Text
+***
+
+# Rich Text
 
 You can use rich text tags to alter the appearance and layout of your text. These tags work like HTML or XML tags, but have less strict syntax.
 
