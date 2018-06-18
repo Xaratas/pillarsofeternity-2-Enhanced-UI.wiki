@@ -6,7 +6,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&rsaquo; [Fonts](#fonts)\
 &nbsp;&nbsp;&nbsp;&nbsp;&rsaquo; [Sprites](#sprites)
 2. **[Documentation](#documentation)**\
-&nbsp;&nbsp;&nbsp;&nbsp;&rsaquo; [Rich Text - Text MeshPro](https://github.com/Xaratas/pillarsofeternity-2-Enhanced-UI/wiki/TextMesh-Pro-Documentation)
+&nbsp;&nbsp;&nbsp;&nbsp;&rsaquo; [Rich Text - Text MeshPro](https://github.com/Xaratas/pillarsofeternity-2-Enhanced-UI/wiki/Rich-Text---Text-MeshPro)
 
 &nbsp;
 
