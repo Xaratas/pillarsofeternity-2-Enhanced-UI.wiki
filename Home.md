@@ -3,14 +3,15 @@
 ### Table of contents:
 
 1. **[Modding Resources](#moddin-resources)**\
-&nbsp;&nbsp;&nbsp;&nbsp;&rsaquo; [Available fonts](#available-fonts)
+&nbsp;&nbsp;&nbsp;&nbsp;&rsaquo; [Fonts](#fonts)\
+&nbsp;&nbsp;&nbsp;&nbsp;&rsaquo; [Sprites](#sprites)
 2. **[Documentation](#documentation)**\
 &nbsp;&nbsp;&nbsp;&nbsp;&rsaquo; [Rich Text - Text MeshPro](https://github.com/Xaratas/pillarsofeternity-2-Enhanced-UI/wiki/TextMesh-Pro-Documentation)
 
-***
+&nbsp;
 
 ## Modding Resources:
-### Available fonts:
+### Fonts:
 
 The following fonts are available through the `<font="[font-name]">` tag:
 
@@ -42,3 +43,6 @@ Remember to close the tag with the `</font>` tag.
 ```
 
 ***
+### Sprites:
+
+To see a list of all available sprites please [click here](https://forums.obsidian.net/topic/100818-how-to-work-with-stringtables/?p=2041213).
