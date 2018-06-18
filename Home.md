@@ -15,7 +15,7 @@
 
 The following fonts are available through the `<font="[font-name]">` tag:
 
-- [Arcade](https://www.dafont.com/arcade-ya.font)
+- [Arcade](https://www.dafont.com/arcade-ya.font) <sup>**&#9840;**</sup> `Arcade SDF`
 - [Arial](https://docs.microsoft.com/en-us/typography/font-list/arial) <sup>**&#9840;**</sup> `Arial SDF`
 - [Avalon](https://www.fontspring.com/fonts/fontsite/avalon)<b>*</b> <sup>**&#9840;**</sup> `Avalon Bold SDF`
 - [Bangers](https://fonts.google.com/specimen/Bangers) <sup>**&#9840;**</sup> `Bangers SDF`
