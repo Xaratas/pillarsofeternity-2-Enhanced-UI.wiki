@@ -7,7 +7,7 @@ You can use rich text tags to alter the appearance and layout of your text. Thes
 
 A tag looks like `<tag>`. Many tags operate on a scope, which you can end with `</tag>`. Such scopes can be nested, and you don't have to close them in the same order that you started them.
 
-Some tags have values and attributes, like `<tag=value>` and `<tag attribute=value>`. These arguments are either names or numeric values. Numbers are either regular decimal numbers, pixels like 1px, percentages like 80%, font units like 1.2em, or hexadecimal color values like #FF. Names can be either with or without double quotes, but if there are more attributes, it's best to use quotes.
+Some tags have values and attributes, like `<tag=value>` and `<tag attribute=value>`. These arguments are either names or numeric values. Numbers are either regular decimal numbers, pixels like `1px`, percentages like `80%`, font units like `1.2em`, or hexadecimal color values like #FF. Names can be either with or without double quotes, but if there are more attributes, it's best to use quotes.
 
 Tags plus their attributes can be up to 128 characters long. This limitation shouldn't be an issue, unless you're using very long string attributes.
 
@@ -18,7 +18,7 @@ Each text object has an overall alignment, but you can override this with tags. 
 Typically, you put these tags at the start of a paragraph. If you do end up with multiply alignment tags on the same line, the last one will win.
 
 Successive alignment scopes don't stack. The `</align>` tag reverts back to the object's overall alignment.
-```
+```XML
 <align="right">Right
 <align="center">Center
 <align="left">Left
@@ -28,7 +28,7 @@ Successive alignment scopes don't stack. The `</align>` tag reverts back to the 
 
 You can change the color of your text in various ways. The most straightforward is to use `<color="colorName">`. Supported color names are black, blue, green, orange, purple, red, white, and yellow.
 
-You can also use a hexadecimal number to specify a color. Such colors are of the form #FFFFFF, or #FFFFFFFF if you also want to define the alpha value. In this case, you can omit the color tag name.
+You can also use a hexadecimal number to specify a color. Such colors are of the form `#FFFFFF`, or `#FFFFFFFF` if you also want to define the alpha value. In this case, you can omit the color tag name.
 
 ```
 <color="red">Red <color=#005500>Dark Green <#0000FF>Blue <color=#FF000088>Semitransparent Red
