@@ -40,3 +40,7 @@ Remember to close the tag with the `</font>` tag.
 ### Sprites:
 
 To see a list of all available sprites please [click here](https://forums.obsidian.net/topic/100818-how-to-work-with-stringtables/?p=2041213).
+
+***
+### Notepad++ Macro:
+This is the macros I'm using to automate the modding process: https://github.com/Xaratas/pillarsofeternity-2-Enhanced-UI/wiki/Notepad---Macro
