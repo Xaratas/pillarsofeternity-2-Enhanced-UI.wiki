@@ -3,16 +3,30 @@
 ***
 
 # Rich Text
--- | -- | -- | --
------------- | ------------- | ------------- | -------------
-![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_24dp.png) Text Alignment | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_24dp.png) Color | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_24dp.png) Bold and Italic | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_24dp.png) Character Spacing
-
-![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Font | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Indentation | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Line Height | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Line Indentation
-![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Text Link | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Lowercase, Uppercase, and Smallcaps | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Margin | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Mark
-![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Monospacing
-![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Noparse | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Non-breaking Spaces | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Page Break | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Font Size
-![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Horizontal Space | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Sprite | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Strikethrough and Underline
-![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Style | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Subscript and Superscript | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Vertical Offset | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png)Text Width
+1. [Text Alignment](#text-alignment)
+2. [Color](#color)
+3. [Bold and Italic](#bold-and-italic)
+4. [Character Spacing](#character-spacing)
+4. [Font](#font)
+4. [Indentation](#indentation)
+4. [Line Height](#line-height)
+4. [Line Indentation](#line-indentation)
+4. [Text Link](#text-link)
+4. [Lowercase, Uppercase, and Smallcaps](#lowercase-uppercase-and-smallcaps)
+4. [Margin](#margin)
+4. [Mark](#mark)
+4. [Monospacing](#monospacing)
+4. [Noparse](#noparse)
+4. [Non-breaking Spaces](#non-breaking-spaces)
+4. [Page Break](#page-break)
+4. [Font Size](#font-size)
+4. [Horizontal Space](#horizontal-space)
+4. [Sprite](#sprite)
+4. [Strikethrough and Underline](#strikethrough-and-underline)
+4. [Style](#style)
+4. [Subscript and Superscript](#subscript-and-superscript)
+4. [Vertical Offset](#vertial-offset)
+4. [Text Width](#text-width)
 
 You can use rich text tags to alter the appearance and layout of your text. These tags work like HTML or XML tags, but have less strict syntax.
 
