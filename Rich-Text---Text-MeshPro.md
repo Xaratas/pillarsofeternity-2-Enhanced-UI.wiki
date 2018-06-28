@@ -1,4 +1,6 @@
 **TextMesh Pro Documentation**
+#### Source:
+http://digitalnativestudios.com/textmeshpro/docs/rich-text/
 
 ***
 
@@ -251,5 +253,5 @@ I remember when we had lots of space for text.
 <width=60%>But those days are long gone.
 ```
 ***
-#### References:
+#### Source:
 http://digitalnativestudios.com/textmeshpro/docs/rich-text/
