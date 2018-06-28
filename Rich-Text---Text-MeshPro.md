@@ -3,30 +3,16 @@
 ***
 
 # Rich Text
-- Text Alignment
-- Color
-- Bold and Italic
-- Character Spacing
-- Font
-- Indentation
-- Line Height
-- Line Indentation
-- Text Link
-- Lowercase, Uppercase, and Smallcaps
-- Margin
-- Mark
-- Monospacing
-- Noparse
-- Non-breaking Spaces
-- Page Break
-- Font Size
-- Horizontal Space
-- Sprite
-- Strikethrough and Underline
-- Style
-- Subscript and Superscript
-- Vertical Offset
-- Text Width
+-- | -- | -- | --
+------------ | ------------- | ------------- | -------------
+![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_24dp.png) Text Alignment | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_24dp.png) Color | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_24dp.png) Bold and Italic | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_24dp.png) Character Spacing
+
+![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Font | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Indentation | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Line Height | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Line Indentation
+![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Text Link | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Lowercase, Uppercase, and Smallcaps | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Margin | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Mark
+![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Monospacing
+![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Noparse | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Non-breaking Spaces | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Page Break | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Font Size
+![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Horizontal Space | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Sprite | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Strikethrough and Underline
+![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Style | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Subscript and Superscript | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png) Vertical Offset | ![](https://raw.githubusercontent.com/Xaratas/pillarsofeternity-2-Enhanced-UI/beta/images/baseline_chevron_right_black_18dp.png)Text Width
 
 You can use rich text tags to alter the appearance and layout of your text. These tags work like HTML or XML tags, but have less strict syntax.
 
